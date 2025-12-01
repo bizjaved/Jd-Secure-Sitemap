@@ -3,6 +3,7 @@ if (!defined('ABSPATH')) exit;
 
 /**
  * Loader class for Jd Secure Sitemap
+ * Orchestrates generator, renderer, and ping services.
  */
 class Jd_Sitemap_Loader {
     public function init() {
